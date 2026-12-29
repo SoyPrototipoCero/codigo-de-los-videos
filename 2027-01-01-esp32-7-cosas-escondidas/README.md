@@ -35,6 +35,7 @@ Los dibujos son de una placa ESP32 de 30 patas. Si la tuya es otra (S3, C3 o de 
 - GPIO25 → capacitor de 10 µF (el + hacia el ESP32) → entrada de un parlante de computadora con amplificador.
 - En el plug: la punta y el anillo van juntos a la señal; el cuerpo, a GND.
 - No conectes un parlante suelto a la pata: pide demasiada corriente.
+- El programa toca 6 segundos de música: descarga también [musica.h](1_dac/musica.h) y déjalo en la misma carpeta que `1_dac.ino`.
 
 ### 2. Táctil
 
