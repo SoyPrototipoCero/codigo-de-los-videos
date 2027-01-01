@@ -1,5 +1,7 @@
 # Cómo quitar soldadura sin dañar la placa
 
+📅 5 de enero de 2027
+
 Cómo quitar soldadura de una placa sin arrancar la pista: primero un poco de estaño nuevo, y después malla o bomba para desoldar. También, qué hacer si la pista ya se arrancó.
 
 ## Lo que se usa
@@ -32,3 +34,5 @@ Cómo quitar soldadura de una placa sin arrancar la pista: primero un poco de es
 - [Epec, por qué se levantan los anillos](https://blog.epectec.com/what-causes-pad-lifting-on-printed-circuit-boards)
 - [iFixit, cómo se usa la bomba](https://www.ifixit.com/Guide/How+to+Use+a+Desoldering+Pump/142538)
 - [Kingbright, calor máximo en un LED](https://www.kingbrightusa.com/webimages/2015/ecatalog/files/assets/basic-html/page88.html)
+
+<!-- hay: Pasos y diagrama; temas: Herramientas y soldadura, Sin código -->

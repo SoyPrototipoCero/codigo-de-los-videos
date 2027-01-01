@@ -1,5 +1,7 @@
 # Optoacoplador: protege tu ESP32 o Arduino con luz
 
+📅 4 de enero de 2027
+
 Un optoacoplador pasa la señal con luz: de un lado tiene un LED infrarrojo y del otro un transistor que la siente. Con un PC817, el golpe de voltaje de un motor no llega a tu ESP32 o Arduino.
 
 ## Piezas
@@ -45,3 +47,5 @@ Un optoacoplador pasa la señal con luz: de un lado tiene un LED infrarrojo y de
 - [Pines del ESP32 (Espressif)](https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-reference/peripherals/gpio.html)
 - [El golpe de un motor al apagarse (Analog Devices)](https://www.analog.com/en/resources/glossary/inductive_kickback.html)
 - [Módulo de relé con optoacoplador (Handson)](https://www.handsontec.com/dataspecs/module/4Ch-relay.pdf)
+
+<!-- hay: Diagrama y piezas; temas: ESP32, MOSFET y transistores, Componentes -->

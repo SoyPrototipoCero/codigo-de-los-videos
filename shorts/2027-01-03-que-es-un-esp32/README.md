@@ -1,5 +1,7 @@
 # ¿Qué es un ESP32 y para qué sirve?
 
+📅 3 de enero de 2027
+
 Prende tu primer LED desde el celular, con la página que sirve la propia placa.
 
 ## Piezas
@@ -32,3 +34,5 @@ Prende tu primer LED desde el celular, con la página que sirve la propia placa.
 - El aviso de la puerta te llega lejos de casa si tu wifi tiene internet y usas un servicio que lo reenvíe al celular.
 - Un motor o una tira LED nunca van directo al pin: usa un transistor o un módulo de relé, y su propia fuente.
 - No compartas el archivo con tu clave escrita.
+
+<!-- hay: Código y diagrama; temas: Para empezar, ESP32 -->

@@ -1,5 +1,7 @@
 # Riega todas tus plantas con un solo MOSFET
 
+📅 3 de enero de 2027
+
 Riego automático para varias plantas con un solo MOSFET y una sola bomba, sin Arduino y sin código. Los dos clavos van en la maceta que se seca primero, y un gotero de rosca en cada maceta reparte el agua.
 
 ## Piezas
@@ -39,3 +41,5 @@ Riego automático para varias plantas con un solo MOSFET y una sola bomba, sin A
 - [Oklahoma State University, las macetas chicas se secan antes](https://extension.okstate.edu/fact-sheets/container-gardening)
 - [University of Saskatchewan, riego por goteo](https://gardening.usask.ca/documents/grow-with-us-pdfs/dripirrigation_website2025.pdf)
 - [Aspen Pumps, el sifón](https://dam.aspenpumps.com/docs/en-GB/fp3326-1-anti-siphon-leaflet)
+
+<!-- hay: Diagrama y piezas; temas: MOSFET y transistores, Sin código -->

@@ -1,5 +1,7 @@
 # 12 componentes electrónicos en 90 segundos
 
+📅 5 de enero de 2027
+
 12 componentes electrónicos y para qué sirve cada uno: fusible, diodo, capacitor, bobina, regulador, resistencia, LED, cristal, microcontrolador, transistor, MOSFET y relé. Sigue la corriente por la placa y aprende la letra que los delata en casi cualquier circuito.
 
 ## Los 12, en orden
@@ -50,3 +52,5 @@ Otras letras que puedes encontrar: IC en vez de U, T o TR en vez de Q, RL o RY e
 - [Cristales (Epson)](https://www.epsondevice.com/crystal/en/techinfo/column/crystal-oscillator/osc.html)
 - [MOSFET IRLZ44N (Infineon)](https://www.infineon.com/part/IRLZ44N)
 - [El relé y su bobina (TE Connectivity)](https://www.te.com/en/products/relays-and-contactors/electromechanical-relays/intersection/coil-drive-relay-contactor-performance.html)
+
+<!-- hay: La lista con sus letras; temas: Para empezar, Componentes -->

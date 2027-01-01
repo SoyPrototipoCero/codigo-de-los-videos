@@ -1,5 +1,7 @@
 # Sube código a tu ESP32 sin cable (OTA)
 
+📅 6 de enero de 2027
+
 La primera carga va con el cable USB; las demás, por wifi, con la librería ArduinoOTA.
 
 ## Código
@@ -19,3 +21,5 @@ La primera carga va con el cable USB; las demás, por wifi, con la librería Ard
 - Si se corta la subida, sigue el programa de siempre. Pero si llega completo y tiene un error tuyo, la placa no regresa sola al anterior: pruébalo antes en otra.
 - El ESP32 clásico usa wifi de 2,4 GHz.
 - No compartas el archivo con tus claves escritas.
+
+<!-- hay: Código y pasos; temas: ESP32 -->

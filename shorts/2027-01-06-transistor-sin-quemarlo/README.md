@@ -1,5 +1,7 @@
 # Cómo conectar un transistor sin quemarlo
 
+📅 6 de enero de 2027
+
 Cómo conectar un transistor a tu Arduino sin quemarlo: le falta una resistencia en la base. Aquí está cómo escogerla y cómo mover un motor pequeño con un PN2222A.
 
 ## Piezas
@@ -42,3 +44,5 @@ Cómo conectar un transistor a tu Arduino sin quemarlo: le falta una resistencia
 - [Hoja de datos del P2N2222A (onsemi)](https://www.onsemi.com/pdf/datasheet/p2n2222a-d.pdf)
 - [Límite por pin, UNO R4 (Arduino)](https://docs.arduino.cc/resources/datasheets/ABX00080-datasheet.pdf)
 - [Diodo 1N4007 (Vishay)](https://www.vishay.com/docs/88503/1n4001.pdf)
+
+<!-- hay: Diagrama y la cuenta de la resistencia; temas: Arduino, MOSFET y transistores, Componentes -->

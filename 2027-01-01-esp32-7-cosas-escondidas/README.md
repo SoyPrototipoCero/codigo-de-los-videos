@@ -1,5 +1,7 @@
 # Tu ESP32 de $5 trae 7 cosas escondidas
 
+📅 1 de enero de 2027
+
 > Los archivos de este video están en [videos-largos/2027-01-01-esp32-7-cosas-escondidas](../videos-largos/2027-01-01-esp32-7-cosas-escondidas).
 
 Siete programas cortos, uno por cada función que ya viene dentro del ESP32.
@@ -118,3 +120,5 @@ Precios de Adafruit, vistos el 28 de diciembre de 2026. Los genéricos cuestan m
 - [ULP en el ESP32](https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-reference/system/ulp.html) y [ULP RISC-V en el S3](https://docs.espressif.com/projects/esp-idf/en/stable/esp32s3/api-reference/system/ulp-risc-v.html)
 - [PCNT](https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-reference/peripherals/pcnt.html) y [TWAI (CAN)](https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-reference/peripherals/twai.html)
 - Texas Instruments: [SN65HVD230](https://www.ti.com/product/SN65HVD230), [distancia y velocidad en CAN (SLLA270)](https://www.ti.com/lit/pdf/slla270), [SN74AHCT125](https://www.ti.com/product/SN74AHCT125), [TPL5110](https://www.ti.com/product/TPL5110)
+
+<!-- hay: 7 códigos y diagramas; temas: ESP32; video: Tu ESP32 de $5 trae 7 cosas escondidas (y las compras aparte) -->

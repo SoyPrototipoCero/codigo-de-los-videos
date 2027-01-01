@@ -1,5 +1,7 @@
 # Multímetro: 3 pruebas para encontrar la falla
 
+📅 4 de enero de 2027
+
 Cómo usar el multímetro para saber por qué tu circuito no prende, en tres pruebas: voltaje DC, continuidad y diodo. Primero ves si llega el voltaje; luego, si un cable está roto por dentro; al final, si el LED está vivo y bien puesto.
 
 ## Conexiones
@@ -26,3 +28,5 @@ Esto es para circuitos de pilas, que son corriente directa (DC). Nunca para el e
 - [Fluke, diodos](https://www.fluke.com/en-us/learn/blog/digital-multimeters/how-to-test-diodes)
 - [Energizer, pilas alcalinas](https://data.energizer.com/pdfs/alkaline_appman.pdf)
 - [Kingbright, LED rojo](https://www.kingbrightusa.com/images/catalog/SPEC/WP7113ID.pdf)
+
+<!-- hay: Pasos y diagrama; temas: Para empezar, Herramientas y soldadura, Sin código -->

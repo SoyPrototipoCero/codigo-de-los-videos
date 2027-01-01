@@ -1,5 +1,7 @@
 # ¿Por qué un ESP32 original cuesta $10 y el clon, $4?
 
+📅 5 de enero de 2027
+
 > Los archivos de este video están en [videos-largos/2027-01-05-esp32-original-vs-clon](../videos-largos/2027-01-05-esp32-original-vs-clon).
 
 Un programa corto que le pregunta a tu ESP32 quién es: modelo, revisión, núcleos, memoria y dirección MAC. También mide la señal del wifi, para comparar dos placas.
@@ -20,3 +22,5 @@ Un clon también puede traer un chip de Espressif: esto revisa el chip, no la pl
 3. Compara los dBm: la que marque más cerca de cero recibe mejor la señal.
 
 No compartas el archivo con tu clave escrita.
+
+<!-- hay: Código; temas: ESP32; video: ESP32 original de $10 vs clon de $4: ¿dónde están los $6? -->
